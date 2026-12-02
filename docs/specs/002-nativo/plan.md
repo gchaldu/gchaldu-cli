@@ -13,7 +13,7 @@ Estado: aprobado
 
 ## Tareas
 
-- [ ] T1: Mostrar la ayuda cuando no hay argumentos
+- [x] T1: Mostrar la ayuda cuando no hay argumentos
   - Archivos: `src/main/java/io/github/gchaldu/cli/GchalduCommand.java`, `src/test/java/io/github/gchaldu/cli/GchalduCommandHelpTest.java`.
   - Cambio: agregar primero un test `C1` que ejecute `GchalduCommand.newCommandLine().execute()` sin argumentos y verifique ayuda en castellano, código `0` y ausencia de error. Luego implementar `Callable<Integer>`, inyectar `CommandSpec` con `@Spec` y devolver `ExitCode.OK` después de escribir el uso con el `PrintWriter` configurado.
   - Test: `./mvnw test -Dtest=GchalduCommandHelpTest`, `./mvnw verify` y `java -jar target/gchaldu.jar`; el jar produce el mismo resultado, con código `0` y sin stack trace.
